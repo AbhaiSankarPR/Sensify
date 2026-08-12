@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Context Meaning",
+  "name": "Sensify",
   "version": "1.0.0",
-  "description": "Shows word meanings in Chrome's native side panel.",
+  "description": "Instant, distraction-free word definitions in your browser's side panel—just double-click.",
   "permissions": [
     "sidePanel",
     "contextMenus"
