@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Context Meaning",
+  "version": "1.0.0",
+  "description": "Shows word meanings in Chrome's native side panel.",
+  "permissions": [
+    "sidePanel",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
